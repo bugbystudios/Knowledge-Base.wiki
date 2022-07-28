@@ -2,7 +2,7 @@
 ***
 
 
-This wiki is the internal documentation of Bugby Studios. It will be used for learning and training purposes. 
+This wiki is the internal documentation of Bugby Studios and will be used for learning and training purposes. 
 Explore using the below links or sidebar
 
 ### [Lessons Learned](https://github.com/bugbystudios/Knowledge-Base/wiki/Lessons-Learned)
