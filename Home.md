@@ -1,4 +1,6 @@
 # Welcome to the Knowledge-Base wiki of Bugby Studios
+***
+
 
 This wiki is the internal documentation of Bugby Studios. It will be used for learning and training purposes. 
 Explore using the below links or sidebar
