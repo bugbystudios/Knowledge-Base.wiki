@@ -1,0 +1,1 @@
+Lessons learned while marketing. Include Discord, Instagram and Twitter
