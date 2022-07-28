@@ -1,6 +1,7 @@
 # Welcome to the Knowledge-Base wiki of Bugby Studios
 
-Explore using the below link or sidebar
+This wiki is the internal documentation of Bugby Studios. This documents will be used for learning and training purposes. 
+Explore using the below links or sidebar
 
 ### [Lessons Learned](https://github.com/bugbystudios/Knowledge-Base/wiki/Lessons-Learned)
 
