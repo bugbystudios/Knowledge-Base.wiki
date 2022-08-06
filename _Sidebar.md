@@ -1,5 +1,4 @@
 ### [Home](https://github.com/bugbystudios/Knowledge-Base/wiki)
-### [Lessons Learned](https://github.com/bugbystudios/Knowledge-Base/wiki/Lessons-Learned)
 
  * [Story Making](https://github.com/bugbystudios/Knowledge-Base/wiki/Story-Making)
  * [Blender](https://github.com/bugbystudios/Knowledge-Base/wiki/Blender)
