@@ -12,4 +12,5 @@ Explore using the below links or sidebar
  * [Mixamo](https://github.com/bugbystudios/Knowledge-Base/wiki/Mixamo)
  * [Unity](https://github.com/bugbystudios/Knowledge-Base/wiki/Unity)
     * [Git](https://github.com/bugbystudios/Knowledge-Base/wiki/Git)
+    * [VRIF](https://github.com/bugbystudios/Knowledge-Base/wiki/VRIF)  
  * [Marketing](https://github.com/bugbystudios/Knowledge-Base/wiki/Marketing)
