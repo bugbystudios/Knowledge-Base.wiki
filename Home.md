@@ -10,7 +10,7 @@ This wiki is the internal documentation of Bugby Studios and will be used for le
 
 _Explore using the below links or sidebar_
 
-### [Lessons Learned](https://github.com/bugbystudios/Knowledge-Base/wiki/Lessons-Learned)
+### Lessons Learned
 
  * [Story Making](https://github.com/bugbystudios/Knowledge-Base/wiki/Story-Making)
  * [Blender](https://github.com/bugbystudios/Knowledge-Base/wiki/Blender)
