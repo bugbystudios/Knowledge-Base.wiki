@@ -5,4 +5,5 @@
 > * [Blender](https://github.com/bugbystudios/Knowledge-Base/wiki/Blender)
 > * [Mixamo](https://github.com/bugbystudios/Knowledge-Base/wiki/Mixamo)
 > * [Unity](https://github.com/bugbystudios/Knowledge-Base/wiki/Unity)
+    * [Git](https://github.com/bugbystudios/Knowledge-Base/wiki/Git)
 > * [Marketing](https://github.com/bugbystudios/Knowledge-Base/wiki/Marketing)
