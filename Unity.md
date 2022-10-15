@@ -24,4 +24,17 @@ Reason: When you load a Scene with LoadSceneMode.Additive, or unload a Scene wit
 Fix: To force Unity to update the tetrahedral tessellation, you can call LightmapSettings.lightProbes.Tetrahedralize()
 Suppose u open a scene called S2, u need to have all the lights and light probes of S1, S2 and S3 in S2(in the exact position). This can help perform a seamless transition of light probes when loading and unloading scenes. Note that the ambient lighting needs to be the same for all scenes 
 
+### SHIMMERING OR FLICKERING OF TEXTURES
+
+Problem: The texture sparkles/shimmer when you(the camera) are far from it. The effect is sound in reflections.
+
+Reason: This is a result of 'texture aliasing'. This occurs because when you are far from the object(with texture) you are trying to render a high-quality (high-res) texture in a small space. The solution is to generate a set of low-res textures of the same texture and load them into GPU based on the position of the camera. If you are near, render the high-res texture and if you r far, render the low-res texture.
+
+Fix: Generate mipmaps on all textures. This can be found in texture import settings.  The shimmering effect is more in a reflective surface. To counteract this, reduce the value of Smoothness and metallic. (the closer to zero, the lesser the effect)
+P.S: Mipmaps might make everything blurry. Therefore use the following setting to get the best result.
+Use Kaiser mipmap filtering mode.  set the filter mode to Trilinear.
+
+Source: [link](https://developer.oculus.com/blog/common-rendering-mistakes-how-to-find-them-and-how-to-fix-them/ )
+
+
 
