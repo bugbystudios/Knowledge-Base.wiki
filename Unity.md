@@ -4,3 +4,14 @@ The enemy(wolf) after being in the attack state, chases the player if the player
 
 
 Fix: the problem was with the stopping distance of the navmesh agent. A stopping distance value of less than 1 proved to be working. 
+
+### UNPACKING WITHOUT BREAKING 
+
+When you unpack a prefab, you lose its connection to the model and therefore you won't be able to make any mesh changes. The solution is to make a prefab variant rather than unpacking the prefab. Hence the project should now contain two assets. One is the original model blend/fbx file and another is a prefab variant file. This is the preferred way of working.
+
+Naming convention
+original/root model: SM_modelName
+prefab variant: PFB_modelName
+
+Note that the root and variant must have the same name, for easy identification of the root of the prefab variant. 
+
