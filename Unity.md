@@ -40,7 +40,8 @@ P.S: Mipmaps might make everything blurry. Therefore use the following setting t
 Use Kaiser mipmap filtering mode.  set the filter mode to Trilinear.
 
 Source: [link](https://developer.oculus.com/blog/common-rendering-mistakes-how-to-find-them-and-how-to-fix-them/ )
-***
 
+![image](https://user-images.githubusercontent.com/110144718/195990284-25cc931d-39d4-4300-a467-2058cee3a874.png)
+***
 
 
