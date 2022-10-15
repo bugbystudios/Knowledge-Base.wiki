@@ -15,3 +15,13 @@ prefab variant: PFB_modelName
 
 Note that the root and variant must have the same name, for easy identification of the root of the prefab variant. 
 
+### LIGHT PROBES IN MULTISCENE LOADING
+
+Problem: Light probes from one scene are carried on to the next. Light probes are not updated in the multi-scene view.
+
+Reason: When you load a Scene with LoadSceneMode.Additive, or unload a Scene with UnloadSceneAsync, Unity does not update the tetrahedral tessellation.
+
+Fix: To force Unity to update the tetrahedral tessellation, you can call LightmapSettings.lightProbes.Tetrahedralize()
+Suppose u open a scene called S2, u need to have all the lights and light probes of S1, S2 and S3 in S2(in the exact position). This can help perform a seamless transition of light probes when loading and unloading scenes. Note that the ambient lighting needs to be the same for all scenes 
+
+
